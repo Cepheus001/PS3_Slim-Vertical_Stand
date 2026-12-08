@@ -16004,9 +16004,9 @@ solid Mesh
   endfacet
 endsolid Mesh
 ```
-![Image One](images/ps3_stand_example_1.png "img1")
-
-![Image Two](images/ps3_Stand_being_Printed.png "img2")
-
-![Image Three](images/ps3_stand_example_2.png "img3")
+<img src="images/ps3_stand_example_1.png">
+<br>
+<img src="images/ps3_Stand_being_Printed.png">
+<br>
+<img src="images/ps3_stand_example_2.png">
 
