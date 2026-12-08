@@ -16006,5 +16006,7 @@ endsolid Mesh
 ```
 
 ![Image One](images/ps3_stand_example_1.png)
+
 ![Image Two](images/ps3_Stand_being_Printed.png)
+
 ![Image Three](images/ps3_stand_example_2.png)
