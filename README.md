@@ -16006,7 +16006,7 @@ endsolid Mesh
 ```
 <img src="images/ps3_stand_example_1.png">
 <br>
-<img src="images/ps3_Stand_being_Printed.png">
+<img src="images/PS3_Stand_being_Printed.png">
 <br>
 <img src="images/ps3_stand_example_2.png">
 
