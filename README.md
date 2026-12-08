@@ -16004,6 +16004,6 @@ solid Mesh
   endfacet
 endsolid Mesh
 ```
-![description](images/ps3_stand_example_1.png)
-![description](images/ps3_Stand_being_Printed.png)
-![description](images/ps3_stand_example_2.png)
+(images/ps3_stand_example_1.png)
+(images/ps3_Stand_being_Printed.png)
+(images/ps3_stand_example_2.png)
